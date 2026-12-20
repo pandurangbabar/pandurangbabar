@@ -1,4 +1,4 @@
-Hi, I am an Expert Magento 2 Freelancer Developer with 10+ years of experience. I have deep experience of Magento 2 development, customization, and bug fixing.
+Hi, I am an Expert Magento 2 Developer with 10+ years of experience. I have deep experience of Magento 2 development, customization, and bug fixing.
 
 Please check my community contributions on the following platforms:
 - StackOverflow - https://magento.stackexchange.com/users/pandurang-babar
