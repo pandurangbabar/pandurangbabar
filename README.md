@@ -1,12 +1,15 @@
 Hi, I am an Expert Magento 2 Developer with 10+ years of experience. I have extensive experience in Magento 2 development, design, customization, and bug fixing.
 
-Please check my community contributions on the following platforms:
-- StackOverflow - https://magento.stackexchange.com/users/pandurang-babar
-- Linked In - https://www.linkedin.com/in/pandurangbabar
-- Magento 2 Marketplace - https://commercemarketplace.adobe.com/partner/Pandurang+B
+Please check out my community contributions on the following platforms:
 
-Feel free to contact me for Magento 2 development help.
-* Email - pandurangmbabar5@gamil.com
+- **Stack Overflow:** https://magento.stackexchange.com/users/pandurang-babar
+- **LinkedIn:** https://www.linkedin.com/in/pandurangbabar
+- **Adobe Commerce Marketplace:** https://commercemarketplace.adobe.com/partner/Pandurang+B
 
-Thank You,<br>
+Feel free to contact me if you need any help with Magento 2 development.
+
+- **Email:** pandurangmbabar5@gmail.com
+
+Thank you,
+
 Pandurang
