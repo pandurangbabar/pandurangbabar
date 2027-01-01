@@ -6,9 +6,9 @@ Please check out my community contributions on the following platforms:
 - **LinkedIn:** https://www.linkedin.com/in/pandurangbabar
 - **Adobe Commerce Marketplace:** https://commercemarketplace.adobe.com/partner/Pandurang+B
 
-Feel free to contact me if you need any help with Magento 2 development.
+For Magento 2 development help, please contact me via email.
 
-- **Email:** pandurangmbabar5@gmail.com
+Email: `pandurangmbabar5@gmail.com`
 
 Thank you,
 
