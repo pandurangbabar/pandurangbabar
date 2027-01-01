@@ -10,6 +10,4 @@ For Magento 2 development help, please contact me via email.
 
 Email: `pandurangmbabar5@gmail.com`
 
-Thank you,
-
-Pandurang
+Thank you.
